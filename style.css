@@ -1,0 +1,46 @@
+body{
+    margin: 0;
+    background:rgb(255, 255green, 255blue);
+}
+h1{
+    background:#e0c08f;
+    margin:0;
+    padding: 10px;
+    font-size:48px;
+    text-align: center;
+}
+
+form{
+    background-color: black;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+ label{
+    color: yellow;
+    font-size: 30px;
+    font-weight: bold;
+ }
+
+ input{
+    width: 350px;
+    height: 40px;
+    border-radius: 20px;
+    padding-left: 10px;
+    font-size: 18px;
+ }
+
+ button{
+    width: 350px;
+    height: 40px;
+    border: none;
+    border-radius: 20px;
+    background: green;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+ }
+ iframe{
+    margin-top: 20px;
+ }
